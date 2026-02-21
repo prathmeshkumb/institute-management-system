@@ -1,0 +1,72 @@
+/* copied from src/CertificateGenerator.css - moved to src/styles */
+
+.certificate-container {
+  width: 100%;
+}
+
+/* Header Gradient - Blue-Grey to Teal */
+.card-header-cert {
+  background: linear-gradient(135deg, #34495e 0%, #16a085 100%);
+  border-bottom: 2px solid #2c3e50;
+}
+
+/* Document Type Toggle Buttons */
+.btn-group .btn {
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  transition: all 0.3s ease;
+}
+
+.btn-group .btn:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.btn-group .btn-light {
+  background-color: white;
+  color: #2c3e50;
+  border-color: white;
+}
+
+.btn-group .btn-outline-light {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Form Styling */
+.form-label {
+  font-weight: 600;
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.input-group-text {
+  background-color: #f8f9fa;
+  border-right: none;
+  color: #6c757d;
+}
+
+.form-control {
+  border-left: none;
+}
+
+.form-control:focus {
+  border-color: #ced4da;
+  box-shadow: none;
+  border-left: 1px solid #ced4da; /* Add border back on focus */
+}
+
+/* Card Shadow & Spacing */
+.card {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.card-body {
+  background-color: #ffffff;
+}
+
+/* Section Divider */
+h5.text-secondary {
+  color: #7f8c8d !important;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+}

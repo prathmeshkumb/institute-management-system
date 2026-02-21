@@ -1,0 +1,12 @@
+.list-container { width: 100%; }
+
+.card-header-list {
+  background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+  padding: 1.5rem;
+  border-radius: 8px 8px 0 0;
+}
+
+.table thead th { text-transform: uppercase; font-size: 0.8rem; letter-spacing: 1px; color: #555; }
+.table tbody td { padding: 1rem 0.75rem; }
+
+.btn-outline-primary:hover, .btn-outline-danger:hover { color: white; }

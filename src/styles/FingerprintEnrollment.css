@@ -1,0 +1,69 @@
+/* src/styles/FingerprintEnrollment.css */
+.enrollment-container {
+  width: 100%;
+}
+
+.card-header-enrollment {
+  background: #2c3e50;
+  padding: 15px 20px;
+}
+
+.scanner-card {
+  background-color: #f8f9fa;
+  border: 1px solid #e9ecef !important;
+}
+
+/* Scanner Icon Wrapper */
+.scanner-icon-wrapper {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  background: white;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.scanner-icon {
+  font-size: 5rem;
+  color: #adb5bd;
+  transition: color 0.3s ease;
+}
+
+/* Scanning State */
+.scanner-icon-wrapper.scanning .scanner-icon {
+  color: #3498db;
+}
+
+/* The sweeping laser line */
+.scan-line {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: #3498db;
+  box-shadow: 0 0 10px #3498db, 0 0 20px #3498db;
+  animation: scan 1.5s infinite linear;
+}
+
+@keyframes scan {
+  0% { top: 0; opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { top: 100%; opacity: 0; }
+}
+
+/* Success State */
+.scanner-icon-wrapper.success {
+  border: 2px solid #198754;
+  box-shadow: 0 0 15px rgba(25, 135, 84, 0.3);
+}
+
+.scanner-icon-wrapper.success .scanner-icon {
+  color: #198754;
+}

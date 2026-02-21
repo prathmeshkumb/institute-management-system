@@ -1,0 +1,9 @@
+.reports-page {
+  max-width: 1100px;
+}
+
+.report-card {
+  border-left: 4px solid #4e73df;
+}
+
+.report-card h3 { margin-top: 0.5rem; }
